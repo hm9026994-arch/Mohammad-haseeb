@@ -4,9 +4,15 @@ using namespace std;
 class Solution {
 public:
     vector<int> runningSum(vector<int>& nums) {
-        for (int i = 1; i < static_cast<int>(nums.size()); ++i) {
-            nums[i] += nums[i - 1];
+        int currentSum = 0;
+        vector<int> ans;
+        ans.reserve(nums.size());
+
+        for (int num : nums) {
+            currentSum += num;
+            ans.push_back(currentSum);
         }
-        return nums;
+
+        return ans;
     }
 };
