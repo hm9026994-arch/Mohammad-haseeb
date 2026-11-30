@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1357-apply-discount-every-n-orders) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/2196-create-binary-tree-from-descriptions) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Tree
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1357-apply-discount-every-n-orders) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/hm9026994-arch/Mohammad-haseeb/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Data Stream
 |  |
